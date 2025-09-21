@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flores Amarillas Naturales</title>
+  <style>
+    body{margin:0;min-height:100vh;background:linear-gradient(135deg,#f9e79f,#f5cba7,#fadbd8);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;font-family:sans-serif}
+    .titulo{font-size:2.5rem;color:#d4a017;text-shadow:2px 2px 5px rgba(0,0,0,0.2);text-align:center;margin-top:20px;margin-bottom:10px;font-family:"Comic Sans MS",cursive,sans-serif}
+    .subtitulo{font-size:1.2rem;color:#d4a017;text-shadow:1px 1px 3px rgba(0,0,0,0.2);text-align:center;margin-bottom:30px;font-family:"Comic Sans MS",cursive,sans-serif}
+    .garden{display:flex;gap:40px;justify-content:center;align-items:flex-end;padding:40px}
+    .flower{cursor:pointer;display:flex;flex-direction:column;align-items:center;transform-origin:center bottom}
+    .flower svg{width:160px;height:160px}
+    .move-a{animation:sway 4s ease-in-out infinite}
+    .move-b{animation:sway 5s ease-in-out -1s infinite}
+    .move-c{animation:sway 4.5s ease-in-out -0.5s infinite}
+
+    @keyframes sway{
+      0%{transform:translateX(-10px) rotate(-3deg)}
+      50%{transform:translateX(10px) rotate(3deg)}
+      100%{transform:translateX(-10px) rotate(-3deg)}
+    }
+
+    .stem{width:10px;height:140px;background:#2e8b57;border-radius:5px;position:relative}
+    .leaf{width:40px;height:20px;background:#3cb371;border-radius:50% 50% 0 50%;position:absolute;left:10px;top:40px;transform:rotate(-30deg)}
+    .leaf.right{left:auto;right:10px;top:80px;transform:rotate(30deg)}
+
+    .overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);flex-direction:column}
+    .overlay.active{display:flex}
+    .card{background:white;padding:20px;border-radius:20px;max-width:90vw;max-height:90vh;position:relative;display:flex;flex-direction:column;align-items:center}
+    .heart-frame{width:min(70vmin,500px);height:min(70vmin,500px);position:relative;margin-bottom:15px}
+    .heart-img{width:100%;height:100%;background-size:cover;background-position:center;-webkit-mask:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M100 179s-6-4-11-8c-17-13-52-44-70-71-14-21-1-54 24-66 18-9 40-1 50 12 10-13 32-21 50-12 25 12 38 45 24 66-18 27-53 58-70 71-5 4-11 8-11 8z"/></svg>') no-repeat center/contain;mask:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M100 179s-6-4-11-8c-17-13-52-44-70-71-14-21-1-54 24-66 18-9 40-1 50 12 10-13 32-21 50-12 25 12 38 45 24 66-18 27-53 58-70 71-5 4-11 8-11 8z"/></svg>') no-repeat center/contain}
+    .card-text{font-size:1.2rem;color:#d4a017;text-align:center;font-family:"Comic Sans MS",cursive,sans-serif}
+    .close{position:absolute;top:10px;right:10px;background:#fff;border:none;padding:6px 10px;border-radius:8px;cursor:pointer}
+  </style>
+</head>
+<body>
+  <h1 class="titulo">Flores Amarillas para Ti 💛</h1>
+  <h2 class="subtitulo">Cada flor guarda un momento especial que he pasado contigo mi vida🌼</h2>
+  <div class="garden">
+    <!-- Flor 1 -->
+    <div class="flower move-a" data-photo="foto1.jpg" data-text="Foto de nuestro primer recuerdo juntos 🌟">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(100,100)">
+          <g fill="url(#petalGrad)" stroke="#d4a017" stroke-width="2">
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(0)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(30)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(60)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(90)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(120)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(150)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(180)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(210)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(240)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(270)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(300)"/>
+            <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(330)"/>
+          </g>
+          <circle r="28" fill="url(#centerGrad)" stroke="#5a3c00" stroke-width="3"/>
+        </g>
+        <defs>
+          <radialGradient id="petalGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff176"/>
+            <stop offset="100%" stop-color="#f1c40f"/>
+          </radialGradient>
+          <radialGradient id="centerGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f7dc6f"/>
+            <stop offset="100%" stop-color="#7d6608"/>
+          </radialGradient>
+        </defs>
+      </svg>
+      <div class="stem">
+        <div class="leaf"></div>
+        <div class="leaf right"></div>
+      </div>
+    </div>
+
+    <!-- Flor 2 -->
+    <div class="flower move-b" data-photo="foto2.jpg" data-text="Otro recuerdo feliz juntos 🌸">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <use href="#flowerShape"/>
+      </svg>
+      <div class="stem">
+        <div class="leaf"></div>
+        <div class="leaf right"></div>
+      </div>
+    </div>
+
+    <!-- Flor 3 -->
+    <div class="flower move-c" data-photo="foto3.jpg" data-text="Y más momentos inolvidables 💖">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <use href="#flowerShape"/>
+      </svg>
+      <div class="stem">
+        <div class="leaf"></div>
+        <div class="leaf right"></div>
+      </div>
+    </div>
+  </div>
+
+  <svg style="display:none">
+    <symbol id="flowerShape" viewBox="0 0 200 200">
+      <g transform="translate(100,100)">
+        <g fill="url(#petalGrad)" stroke="#d4a017" stroke-width="2">
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(0)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(30)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(60)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(90)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(120)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(150)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(180)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(210)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(240)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(270)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(300)"/>
+          <path d="M0,-70 C15,-60 15,-20 0,0 C-15,-20 -15,-60 0,-70Z" transform="rotate(330)"/>
+        </g>
+        <circle r="28" fill="url(#centerGrad)" stroke="#5a3c00" stroke-width="3"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="overlay" id="overlay">
+    <div class="card">
+      <button class="close" id="btnClose">✕</button>
+      <div class="heart-frame">
+        <div class="heart-img" id="heartImg" style="background-image:url('photo1.jpg')"></div>
+      </div>
+      <div class="card-text" id="cardText">Texto de ejemplo</div>
+    </div>
+  </div>
+
+  <script>
+    const flowers=document.querySelectorAll('.flower');
+    const overlay=document.getElementById('overlay');
+    const heartImg=document.getElementById('heartImg');
+    const cardText=document.getElementById('cardText');
+    const btnClose=document.getElementById('btnClose');
+
+    flowers.forEach(f=>f.addEventListener('click',()=>{
+      heartImg.style.backgroundImage=`url('${f.dataset.photo}')`;
+      cardText.textContent = f.dataset.text;
+      overlay.classList.add('active');
+    }));
+
+    btnClose.addEventListener('click',()=>overlay.classList.remove('active'));
+    overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.classList.remove('active')});
+  </script>
+</body>
+</html>
